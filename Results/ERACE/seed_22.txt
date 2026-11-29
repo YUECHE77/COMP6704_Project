@@ -1,0 +1,290 @@
+----- Finished training for Task 1 -----
+Eval on Task 1: Test Acc. = 71.2%
+* Accuracies averaged across all tasks: 71.2%
+* Averaged test loss: 0.696
+
+----- Finished training for Task 2 -----
+Eval on Task 1: Test Acc. = 43.6%
+Eval on Task 2: Test Acc. = 63.2%
+* Accuracies averaged across all tasks: 53.4%
+* Averaged test loss: 1.663
+
+----- Finished training for Task 3 -----
+Eval on Task 1: Test Acc. = 41.6%
+Eval on Task 2: Test Acc. = 45.6%
+Eval on Task 3: Test Acc. = 51.4%
+* Accuracies averaged across all tasks: 46.2%
+* Averaged test loss: 2.015
+
+----- Finished training for Task 4 -----
+Eval on Task 1: Test Acc. = 35.8%
+Eval on Task 2: Test Acc. = 39.6%
+Eval on Task 3: Test Acc. = 32.0%
+Eval on Task 4: Test Acc. = 48.6%
+* Accuracies averaged across all tasks: 39.0%
+* Averaged test loss: 2.595
+
+----- Finished training for Task 5 -----
+Eval on Task 1: Test Acc. = 37.4%
+Eval on Task 2: Test Acc. = 36.4%
+Eval on Task 3: Test Acc. = 35.8%
+Eval on Task 4: Test Acc. = 39.8%
+Eval on Task 5: Test Acc. = 57.2%
+* Accuracies averaged across all tasks: 41.32%
+* Averaged test loss: 2.872
+
+----- Finished training for Task 6 -----
+Eval on Task 1: Test Acc. = 31.2%
+Eval on Task 2: Test Acc. = 31.8%
+Eval on Task 3: Test Acc. = 29.8%
+Eval on Task 4: Test Acc. = 30.4%
+Eval on Task 5: Test Acc. = 35.4%
+Eval on Task 6: Test Acc. = 45.2%
+* Accuracies averaged across all tasks: 33.96666666666667%
+* Averaged test loss: 3.346
+
+----- Finished training for Task 7 -----
+Eval on Task 1: Test Acc. = 24.8%
+Eval on Task 2: Test Acc. = 29.2%
+Eval on Task 3: Test Acc. = 25.2%
+Eval on Task 4: Test Acc. = 32.0%
+Eval on Task 5: Test Acc. = 38.4%
+Eval on Task 6: Test Acc. = 32.4%
+Eval on Task 7: Test Acc. = 52.0%
+* Accuracies averaged across all tasks: 33.42857142857143%
+* Averaged test loss: 3.735
+
+----- Finished training for Task 8 -----
+Eval on Task 1: Test Acc. = 23.4%
+Eval on Task 2: Test Acc. = 28.2%
+Eval on Task 3: Test Acc. = 24.8%
+Eval on Task 4: Test Acc. = 24.4%
+Eval on Task 5: Test Acc. = 37.6%
+Eval on Task 6: Test Acc. = 26.6%
+Eval on Task 7: Test Acc. = 39.2%
+Eval on Task 8: Test Acc. = 52.4%
+* Accuracies averaged across all tasks: 32.075%
+* Averaged test loss: 3.983
+
+----- Finished training for Task 9 -----
+Eval on Task 1: Test Acc. = 19.6%
+Eval on Task 2: Test Acc. = 25.4%
+Eval on Task 3: Test Acc. = 23.6%
+Eval on Task 4: Test Acc. = 25.2%
+Eval on Task 5: Test Acc. = 33.4%
+Eval on Task 6: Test Acc. = 21.6%
+Eval on Task 7: Test Acc. = 31.2%
+Eval on Task 8: Test Acc. = 38.6%
+Eval on Task 9: Test Acc. = 44.2%
+* Accuracies averaged across all tasks: 29.2%
+* Averaged test loss: 4.260
+
+----- Finished training for Task 10 -----
+Eval on Task 1: Test Acc. = 19.8%
+Eval on Task 2: Test Acc. = 24.8%
+Eval on Task 3: Test Acc. = 22.0%
+Eval on Task 4: Test Acc. = 22.0%
+Eval on Task 5: Test Acc. = 29.8%
+Eval on Task 6: Test Acc. = 22.4%
+Eval on Task 7: Test Acc. = 30.8%
+Eval on Task 8: Test Acc. = 30.0%
+Eval on Task 9: Test Acc. = 35.8%
+Eval on Task 10: Test Acc. = 54.4%
+* Accuracies averaged across all tasks: 29.18%
+* Averaged test loss: 4.510
+
+----- Finished training for Task 11 -----
+Eval on Task 1: Test Acc. = 19.2%
+Eval on Task 2: Test Acc. = 21.8%
+Eval on Task 3: Test Acc. = 18.6%
+Eval on Task 4: Test Acc. = 23.4%
+Eval on Task 5: Test Acc. = 25.8%
+Eval on Task 6: Test Acc. = 18.6%
+Eval on Task 7: Test Acc. = 26.0%
+Eval on Task 8: Test Acc. = 29.0%
+Eval on Task 9: Test Acc. = 33.2%
+Eval on Task 10: Test Acc. = 33.0%
+Eval on Task 11: Test Acc. = 65.0%
+* Accuracies averaged across all tasks: 28.509090909090908%
+* Averaged test loss: 4.671
+
+----- Finished training for Task 12 -----
+Eval on Task 1: Test Acc. = 17.2%
+Eval on Task 2: Test Acc. = 20.8%
+Eval on Task 3: Test Acc. = 18.4%
+Eval on Task 4: Test Acc. = 19.2%
+Eval on Task 5: Test Acc. = 29.4%
+Eval on Task 6: Test Acc. = 14.8%
+Eval on Task 7: Test Acc. = 23.4%
+Eval on Task 8: Test Acc. = 27.4%
+Eval on Task 9: Test Acc. = 28.8%
+Eval on Task 10: Test Acc. = 33.4%
+Eval on Task 11: Test Acc. = 37.8%
+Eval on Task 12: Test Acc. = 48.6%
+* Accuracies averaged across all tasks: 26.6%
+* Averaged test loss: 4.676
+
+----- Finished training for Task 13 -----
+Eval on Task 1: Test Acc. = 14.8%
+Eval on Task 2: Test Acc. = 21.4%
+Eval on Task 3: Test Acc. = 12.4%
+Eval on Task 4: Test Acc. = 19.6%
+Eval on Task 5: Test Acc. = 24.6%
+Eval on Task 6: Test Acc. = 16.0%
+Eval on Task 7: Test Acc. = 23.6%
+Eval on Task 8: Test Acc. = 25.4%
+Eval on Task 9: Test Acc. = 30.6%
+Eval on Task 10: Test Acc. = 25.6%
+Eval on Task 11: Test Acc. = 39.4%
+Eval on Task 12: Test Acc. = 36.8%
+Eval on Task 13: Test Acc. = 52.8%
+* Accuracies averaged across all tasks: 26.384615384615383%
+* Averaged test loss: 4.805
+
+----- Finished training for Task 14 -----
+Eval on Task 1: Test Acc. = 15.0%
+Eval on Task 2: Test Acc. = 19.6%
+Eval on Task 3: Test Acc. = 12.8%
+Eval on Task 4: Test Acc. = 20.4%
+Eval on Task 5: Test Acc. = 24.2%
+Eval on Task 6: Test Acc. = 14.4%
+Eval on Task 7: Test Acc. = 25.4%
+Eval on Task 8: Test Acc. = 21.2%
+Eval on Task 9: Test Acc. = 25.2%
+Eval on Task 10: Test Acc. = 22.4%
+Eval on Task 11: Test Acc. = 28.6%
+Eval on Task 12: Test Acc. = 29.2%
+Eval on Task 13: Test Acc. = 34.6%
+Eval on Task 14: Test Acc. = 47.6%
+* Accuracies averaged across all tasks: 24.32857142857143%
+* Averaged test loss: 4.937
+
+----- Finished training for Task 15 -----
+Eval on Task 1: Test Acc. = 13.4%
+Eval on Task 2: Test Acc. = 15.8%
+Eval on Task 3: Test Acc. = 10.4%
+Eval on Task 4: Test Acc. = 17.6%
+Eval on Task 5: Test Acc. = 23.8%
+Eval on Task 6: Test Acc. = 12.0%
+Eval on Task 7: Test Acc. = 18.6%
+Eval on Task 8: Test Acc. = 19.8%
+Eval on Task 9: Test Acc. = 23.0%
+Eval on Task 10: Test Acc. = 22.4%
+Eval on Task 11: Test Acc. = 26.6%
+Eval on Task 12: Test Acc. = 27.4%
+Eval on Task 13: Test Acc. = 27.8%
+Eval on Task 14: Test Acc. = 26.2%
+Eval on Task 15: Test Acc. = 45.4%
+* Accuracies averaged across all tasks: 22.013333333333332%
+* Averaged test loss: 5.202
+
+----- Finished training for Task 16 -----
+Eval on Task 1: Test Acc. = 14.0%
+Eval on Task 2: Test Acc. = 19.6%
+Eval on Task 3: Test Acc. = 11.2%
+Eval on Task 4: Test Acc. = 13.4%
+Eval on Task 5: Test Acc. = 24.6%
+Eval on Task 6: Test Acc. = 14.0%
+Eval on Task 7: Test Acc. = 17.8%
+Eval on Task 8: Test Acc. = 18.4%
+Eval on Task 9: Test Acc. = 21.0%
+Eval on Task 10: Test Acc. = 21.4%
+Eval on Task 11: Test Acc. = 26.6%
+Eval on Task 12: Test Acc. = 26.2%
+Eval on Task 13: Test Acc. = 28.4%
+Eval on Task 14: Test Acc. = 23.8%
+Eval on Task 15: Test Acc. = 26.8%
+Eval on Task 16: Test Acc. = 46.0%
+* Accuracies averaged across all tasks: 22.075%
+* Averaged test loss: 5.278
+
+----- Finished training for Task 17 -----
+Eval on Task 1: Test Acc. = 11.0%
+Eval on Task 2: Test Acc. = 19.2%
+Eval on Task 3: Test Acc. = 13.0%
+Eval on Task 4: Test Acc. = 14.2%
+Eval on Task 5: Test Acc. = 20.2%
+Eval on Task 6: Test Acc. = 10.2%
+Eval on Task 7: Test Acc. = 16.4%
+Eval on Task 8: Test Acc. = 15.6%
+Eval on Task 9: Test Acc. = 22.0%
+Eval on Task 10: Test Acc. = 17.8%
+Eval on Task 11: Test Acc. = 26.2%
+Eval on Task 12: Test Acc. = 21.4%
+Eval on Task 13: Test Acc. = 26.8%
+Eval on Task 14: Test Acc. = 19.8%
+Eval on Task 15: Test Acc. = 22.4%
+Eval on Task 16: Test Acc. = 29.8%
+Eval on Task 17: Test Acc. = 55.0%
+* Accuracies averaged across all tasks: 21.235294117647058%
+* Averaged test loss: 5.568
+
+----- Finished training for Task 18 -----
+Eval on Task 1: Test Acc. = 8.4%
+Eval on Task 2: Test Acc. = 18.4%
+Eval on Task 3: Test Acc. = 9.8%
+Eval on Task 4: Test Acc. = 13.2%
+Eval on Task 5: Test Acc. = 22.0%
+Eval on Task 6: Test Acc. = 10.2%
+Eval on Task 7: Test Acc. = 14.4%
+Eval on Task 8: Test Acc. = 13.8%
+Eval on Task 9: Test Acc. = 20.2%
+Eval on Task 10: Test Acc. = 22.8%
+Eval on Task 11: Test Acc. = 19.8%
+Eval on Task 12: Test Acc. = 19.8%
+Eval on Task 13: Test Acc. = 18.8%
+Eval on Task 14: Test Acc. = 17.4%
+Eval on Task 15: Test Acc. = 20.8%
+Eval on Task 16: Test Acc. = 22.4%
+Eval on Task 17: Test Acc. = 36.4%
+Eval on Task 18: Test Acc. = 57.0%
+* Accuracies averaged across all tasks: 20.31111111111111%
+* Averaged test loss: 5.707
+
+----- Finished training for Task 19 -----
+Eval on Task 1: Test Acc. = 11.2%
+Eval on Task 2: Test Acc. = 17.0%
+Eval on Task 3: Test Acc. = 10.6%
+Eval on Task 4: Test Acc. = 12.6%
+Eval on Task 5: Test Acc. = 19.4%
+Eval on Task 6: Test Acc. = 8.6%
+Eval on Task 7: Test Acc. = 11.8%
+Eval on Task 8: Test Acc. = 14.6%
+Eval on Task 9: Test Acc. = 17.8%
+Eval on Task 10: Test Acc. = 17.2%
+Eval on Task 11: Test Acc. = 19.6%
+Eval on Task 12: Test Acc. = 20.4%
+Eval on Task 13: Test Acc. = 23.0%
+Eval on Task 14: Test Acc. = 16.2%
+Eval on Task 15: Test Acc. = 20.6%
+Eval on Task 16: Test Acc. = 20.2%
+Eval on Task 17: Test Acc. = 27.6%
+Eval on Task 18: Test Acc. = 34.8%
+Eval on Task 19: Test Acc. = 51.6%
+* Accuracies averaged across all tasks: 19.726315789473684%
+* Averaged test loss: 5.755
+
+----- Finished training for Task 20 -----
+Eval on Task 1: Test Acc. = 9.0%
+Eval on Task 2: Test Acc. = 14.6%
+Eval on Task 3: Test Acc. = 8.2%
+Eval on Task 4: Test Acc. = 14.0%
+Eval on Task 5: Test Acc. = 21.2%
+Eval on Task 6: Test Acc. = 7.8%
+Eval on Task 7: Test Acc. = 14.4%
+Eval on Task 8: Test Acc. = 15.0%
+Eval on Task 9: Test Acc. = 16.0%
+Eval on Task 10: Test Acc. = 16.0%
+Eval on Task 11: Test Acc. = 20.2%
+Eval on Task 12: Test Acc. = 19.6%
+Eval on Task 13: Test Acc. = 17.2%
+Eval on Task 14: Test Acc. = 16.0%
+Eval on Task 15: Test Acc. = 17.6%
+Eval on Task 16: Test Acc. = 22.6%
+Eval on Task 17: Test Acc. = 25.4%
+Eval on Task 18: Test Acc. = 28.8%
+Eval on Task 19: Test Acc. = 40.2%
+Eval on Task 20: Test Acc. = 51.0%
+* Accuracies averaged across all tasks: 19.74%
+* Averaged test loss: 5.728
+
