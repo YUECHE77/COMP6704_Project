@@ -74,7 +74,7 @@ The `--save-path` argument is optional and saves a checkpoint for later evaluati
 
 ## Reproducing results from checkpoints
 
-The trained checkpoints are available from https://connectpolyu-my.sharepoint.com/:f:/g/personal/26033284r_connect_polyu_hk/IgDtOLLD35Y6Q4fBxQsTRjMqAZRhP6nc1nRWX2Vz8u5gp6A?e=KlqKQ5. Download them and place them in the following structure:
+The trained checkpoints are available from (!!! Don't Click It, Copy It!!!) https://connectpolyu-my.sharepoint.com/:f:/g/personal/26033284r_connect_polyu_hk/IgDtOLLD35Y6Q4fBxQsTRjMqAZRhP6nc1nRWX2Vz8u5gp6A?e=KlqKQ5. Download them and place them in the following structure:
 
 ```text
 Weights/
